@@ -16,11 +16,7 @@ This project presents the transistor-level design and simulation of an **8-bit R
 
 ✅ Transient Simulation Completed
 
-🚧 Layout Design – In Progress
 
-🚧 DRC Verification – Pending
-
-🚧 LVS Verification – Pending
 
 ---
 
@@ -29,8 +25,12 @@ This project presents the transistor-level design and simulation of an **8-bit R
 - Cadence Virtuoso
 - Spectre Simulator
 - 45nm CMOS Technology
+- 18nm FinFET technology
 
 ---
+
+## Results
+The RCA 2 finFET will consume less delay but more power compared RCA 1
 
 ## Project Workflow
 
@@ -39,17 +39,8 @@ This project presents the transistor-level design and simulation of an **8-bit R
 3. 8-bit Ripple Carry Adder Design
 4. Symbol Creation
 5. Transient Simulation
-6. Layout (Ongoing)
-7. DRC and LVS (Upcoming)
-
----
-
-## Future Work
-
-- Complete Layout
-- DRC Verification
-- LVS Verification
-- 18nm Implementation
+6. calculate delay
+7. implement same in 18nm
 
 ---
 
